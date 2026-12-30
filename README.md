@@ -131,6 +131,11 @@ python scripts/eval.py Go2-Chase-Terrain --checkpoint model.pt --terrain stairs 
 `--mode chase|dodge|both|mixed` overrides the task's episode modes; `--terrain` puts env 0 on
 one terrain type (`flat`, `stairs`, `stairs_inv`, `boxes`, `rough`, `slope`, `slope_inv`).
 
+### Walking task (branch `e26-velocity`)
+
+Velocity commands with a trot clock on flat ground, a copy of the e26 policy of `unitree_rl_lab` trained with SuperMimic:
+see [go2_supermimic/velocity/README.md](go2_supermimic/velocity/README.md).
+
 ## 🔌 Interfaces
 
 **Policy.** `Actor` (`go2_supermimic/supermimic/train.py`): an MLP from the stacked actor

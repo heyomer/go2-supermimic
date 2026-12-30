@@ -17,6 +17,8 @@ dependencies = [
   "mediapy",
   "pillow",
   "tensorboard",
+  "onnx",
+  "pyyaml",
 ]
 
 [project.optional-dependencies]
